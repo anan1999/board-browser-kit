@@ -1,12 +1,6 @@
 # Board Browser Kit
 
-Board Browser Kit installs and configures Mozilla Firefox ESR on the QCS8550
-Linux board GUI. The public release is a small online installer: it does not
-embed Firefox, Debian libraries, Noto fonts, or GNOME icon themes.
-
-During installation, the board downloads pinned third-party packages from
-Mozilla and Debian, verifies every file with SHA-256, and keeps the Debian
-license files.
+Board Browser Kit installs Firefox ESR for the QCS8550 Linux board’s graphical interface. The online installer connects from the board to Mozilla and Debian to fetch pinned packages, verifies each file with SHA-256, and retains Debian’s license files. The board needs a working Ethernet connection during setup. The public installer does not bundle Firefox, Debian libraries, Noto fonts, or GNOME icon themes.
 
 ## Quick Install
 
@@ -46,3 +40,4 @@ adb shell /data/local/tmp/board-browser-kit/board-open-firefox https://www.youtu
 Firefox is a Mozilla product. Board Browser Kit is an independent installation
 and compatibility tool and is not published, sponsored, or endorsed by
 Mozilla.
+
